@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "fleetspend-copilot"
+version = "0.1.0"
+description = "Prototype: FleetSpend Copilot — telecom cost anomaly detection"
+authors = ["You <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = ">=0.95.2,<0.100.0"
+uvicorn = "^0.22.0"
+streamlit = "^1.24.0"
+pydantic = "^1.10.7"
+sentence-transformers = "^2.2.2"
+chromadb = "^0.4.7"
+anthropic = "^1.0.0"
+faker = "^18.9.0"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
